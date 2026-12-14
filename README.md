@@ -18,7 +18,6 @@ Sou profissional de TI com atuação focada em **análise de incidentes, suporte
 #### **Operações de TI & ITSM**
 ![ITSM](https://img.shields.io/badge/ITSM%20%26%20ITIL-0052CC?style=for-the-badge&logo=opsgenie&logoColor=white)
 ![GLPI](https://img.shields.io/badge/GLPI-000000?style=for-the-badge&logo=glpi&logoColor=white)
-![Redes](https://img.shields.io/badge/Redes%20%26%20Infra-412991?style=for-the-badge&logo=diagramsdotnet&logoColor=white)
 ![Hardware](https://img.shields.io/badge/Hardware%20%26%20Suporte-4D4D4D?style=for-the-badge)
 
 #### **Análise de Dados & Desenvolvimento**
